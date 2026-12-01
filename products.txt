@@ -1,0 +1,10 @@
+Electronics,101,Laptop,15,45000,12
+Electronics,102,Smartphone,25,18000,12
+Electronics,103,Bluetooth Speaker,8,2500,6
+Electronics,104,Wireless Mouse,40,600,6
+Electronics,105,LED Monitor,5,9500,24
+Grocery,106,Basmati Rice (1kg),100,95,30-12-2027
+Grocery,107,Wheat Flour (5kg),60,260,15-09-2027
+Grocery,108,Sunflower Oil (1L),7,150,10-06-2027
+Grocery,109,Sugar (1kg),80,48,20-11-2027
+Grocery,110,Tea Powder (500g),30,210,05-03-2028

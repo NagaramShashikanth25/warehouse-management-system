@@ -20,7 +20,7 @@ check low-stock products and calculate the total value of the inventory.
 3. Compile both files:
 
    ```bash
-   javac Main.java Product.java
+   javac Main.java
    ```
 
 4. Run the program:
